@@ -2,6 +2,8 @@
 
 <h1 align="center">LG Smart Touch Enabler</h1>
 
+<p align="center"><img src="docs/assets/social-preview.png" alt="LG Smart Touch Enabler on an LG Smart Monitor Swing" width="100%"></p>
+
 <p align="center">
   <a href="https://github.com/alexeinz/lgsmart_touch_enabler/actions/workflows/ci.yml"><img src="https://github.com/alexeinz/lgsmart_touch_enabler/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/alexeinz/lgsmart_touch_enabler/releases/latest"><img src="https://img.shields.io/github/v/release/alexeinz/lgsmart_touch_enabler?label=download&color=blue" alt="Latest release"></a>
